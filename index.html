@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pulluri Nikhil Kumar | Portfolio</title>
+  <meta name="description"
+    content="Portfolio of Pulluri Nikhil Kumar — Student, Web Developer, and Tech Enthusiast from Malla Reddy University." />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet" />
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- ============================================
+       NAVIGATION BAR — fixed at the top
+       ============================================ -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">NK<span>.</span></a>
+
+      <!-- Desktop + mobile nav links -->
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <!-- Hamburger toggle (mobile) -->
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ============================================
+       HERO / HOME SECTION
+       ============================================ -->
+  <section id="home" class="hero">
+    <div class="hero-particles" id="particles"></div>
+
+    <div class="hero-content">
+      <!-- Profile image -->
+      <div class="hero-image-wrapper">
+        <img src="profile.png" alt="Pulluri Nikhil Kumar" class="hero-image" />
+        <div class="hero-image-ring"></div>
+      </div>
+
+      <!-- Name & tagline -->
+      <h1 class="hero-name">
+        PULLURI <span class="highlight">NIKHIL</span> KUMAR
+      </h1>
+      <p class="hero-tagline">Student &nbsp;|&nbsp; Web Developer &nbsp;|&nbsp; Tech Enthusiast</p>
+
+      <!-- CTA buttons -->
+      <div class="hero-cta">
+        <a href="#projects" class="btn btn-primary">View My Work</a>
+        <a href="#contact" class="btn btn-outline">Get In Touch</a>
+      </div>
+
+      <!-- Social mini-links -->
+      <div class="hero-socials">
+        <a href="https://github.com/" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+        <a href="https://linkedin.com/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        <a href="mailto:nikhil@example.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+      </div>
+    </div>
+
+    <!-- Scroll-down indicator -->
+    <div class="scroll-indicator">
+      <div class="mouse">
+        <div class="wheel"></div>
+      </div>
+      <p>Scroll Down</p>
+    </div>
+  </section>
+
+  <!-- ============================================
+       ABOUT SECTION
+       ============================================ -->
+  <section id="about" class="section about">
+    <div class="container">
+      <h2 class="section-title">About <span class="highlight">Me</span></h2>
+      <div class="section-line"></div>
+
+      <div class="about-grid">
+        <!-- Text block -->
+        <div class="about-text">
+          <p>
+            Hi there! I'm <strong>Pulluri Nikhil Kumar</strong>, a passionate and driven student
+            at <strong>Malla Reddy University</strong>. I love turning ideas into real, interactive
+            web experiences and am constantly sharpening my skills in modern front-end and
+            back-end technologies.
+          </p>
+          <p>
+            My interests revolve around <em>web development</em>, <em>programming</em>,
+            <em>open-source contribution</em>, and exploring emerging tech like AI &amp; cloud computing.
+            When I'm not coding, you'll find me reading tech blogs, building side projects,
+            or leveling up on competitive programming platforms.
+          </p>
+
+          <!-- Quick-info cards -->
+          <div class="about-info-cards">
+            <div class="info-card">
+              <i class="fas fa-graduation-cap"></i>
+              <div>
+                <h4>Education</h4>
+                <p>Malla Reddy University</p>
+              </div>
+            </div>
+            <div class="info-card">
+              <i class="fas fa-map-marker-alt"></i>
+              <div>
+                <h4>Location</h4>
+                <p>Hyderabad, India</p>
+              </div>
+            </div>
+            <div class="info-card">
+              <i class="fas fa-code"></i>
+              <div>
+                <h4>Focus</h4>
+                <p>Full-Stack Web Dev</p>
+              </div>
+            </div>
+            <div class="info-card">
+              <i class="fas fa-heart"></i>
+              <div>
+                <h4>Passion</h4>
+                <p>Building Cool Stuff</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Stats block -->
+        <div class="about-stats">
+          <div class="stat-card">
+            <span class="stat-number" data-target="5">0</span><span class="stat-plus">+</span>
+            <p>Projects Built</p>
+          </div>
+          <div class="stat-card">
+            <span class="stat-number" data-target="6">0</span><span class="stat-plus">+</span>
+            <p>Technologies</p>
+          </div>
+          <div class="stat-card">
+            <span class="stat-number" data-target="500">0</span><span class="stat-plus">+</span>
+            <p>Commits on GitHub</p>
+          </div>
+          <div class="stat-card">
+            <span class="stat-number" data-target="100">0</span><span class="stat-plus">%</span>
+            <p>Dedicated</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       PROJECTS SECTION
+       ============================================ -->
+  <section id="projects" class="section projects">
+    <div class="container">
+      <h2 class="section-title">My <span class="highlight">Projects</span></h2>
+      <div class="section-line"></div>
+
+      <div class="projects-grid">
+        <!-- Project 1 -->
+        <article class="project-card" data-aos="fade-up">
+          <div class="project-image">
+            <div class="project-placeholder"><i class="fas fa-tasks"></i></div>
+            <div class="project-overlay">
+              <a href="#" class="project-link" title="Live Demo"><i class="fas fa-external-link-alt"></i></a>
+              <a href="#" class="project-link" title="Source Code"><i class="fab fa-github"></i></a>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3>Smart Attendance System</h3>
+            <p>A full-stack web app for faculty to mark attendance digitally, with dashboards and low-attendance alerts.
+            </p>
+            <div class="project-tags">
+              <span>Node.js</span><span>MongoDB</span><span>Express</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="project-card" data-aos="fade-up">
+          <div class="project-image">
+            <div class="project-placeholder"><i class="fas fa-cloud-sun-rain"></i></div>
+            <div class="project-overlay">
+              <a href="#" class="project-link" title="Live Demo"><i class="fas fa-external-link-alt"></i></a>
+              <a href="#" class="project-link" title="Source Code"><i class="fab fa-github"></i></a>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3>Weather Dashboard</h3>
+            <p>Real-time weather application using OpenWeather API with dynamic backgrounds, forecasts, and location
+              search.</p>
+            <div class="project-tags">
+              <span>JavaScript</span><span>API</span><span>CSS</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 3 -->
+        <article class="project-card" data-aos="fade-up">
+          <div class="project-image">
+            <div class="project-placeholder"><i class="fas fa-shopping-cart"></i></div>
+            <div class="project-overlay">
+              <a href="#" class="project-link" title="Live Demo"><i class="fas fa-external-link-alt"></i></a>
+              <a href="#" class="project-link" title="Source Code"><i class="fab fa-github"></i></a>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3>E-Commerce Store</h3>
+            <p>A responsive online store with product filtering, cart management, and a seamless checkout experience.
+            </p>
+            <div class="project-tags">
+              <span>React</span><span>Firebase</span><span>Stripe</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       SKILLS SECTION
+       ============================================ -->
+  <section id="skills" class="section skills">
+    <div class="container">
+      <h2 class="section-title">My <span class="highlight">Skills</span></h2>
+      <div class="section-line"></div>
+
+      <div class="skills-grid">
+        <!-- Skill card -->
+        <div class="skill-card">
+          <div class="skill-icon"><i class="fab fa-html5"></i></div>
+          <h3>HTML5</h3>
+          <div class="skill-bar">
+            <div class="skill-fill" data-level="90"></div>
+          </div>
+          <span class="skill-percent">90%</span>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon"><i class="fab fa-css3-alt"></i></div>
+          <h3>CSS3</h3>
+          <div class="skill-bar">
+            <div class="skill-fill" data-level="85"></div>
+          </div>
+          <span class="skill-percent">85%</span>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon"><i class="fab fa-js-square"></i></div>
+          <h3>JavaScript</h3>
+          <div class="skill-bar">
+            <div class="skill-fill" data-level="80"></div>
+          </div>
+          <span class="skill-percent">80%</span>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon"><i class="fab fa-python"></i></div>
+          <h3>Python</h3>
+          <div class="skill-bar">
+            <div class="skill-fill" data-level="75"></div>
+          </div>
+          <span class="skill-percent">75%</span>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon"><i class="fab fa-react"></i></div>
+          <h3>React</h3>
+          <div class="skill-bar">
+            <div class="skill-fill" data-level="70"></div>
+          </div>
+          <span class="skill-percent">70%</span>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon"><i class="fab fa-node-js"></i></div>
+          <h3>Node.js</h3>
+          <div class="skill-bar">
+            <div class="skill-fill" data-level="65"></div>
+          </div>
+          <span class="skill-percent">65%</span>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon"><i class="fab fa-git-alt"></i></div>
+          <h3>Git</h3>
+          <div class="skill-bar">
+            <div class="skill-fill" data-level="80"></div>
+          </div>
+          <span class="skill-percent">80%</span>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon"><i class="fas fa-database"></i></div>
+          <h3>SQL / MongoDB</h3>
+          <div class="skill-bar">
+            <div class="skill-fill" data-level="60"></div>
+          </div>
+          <span class="skill-percent">60%</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       CONTACT SECTION
+       ============================================ -->
+  <section id="contact" class="section contact">
+    <div class="container">
+      <h2 class="section-title">Get In <span class="highlight">Touch</span></h2>
+      <div class="section-line"></div>
+
+      <div class="contact-grid">
+        <!-- Contact info cards -->
+        <div class="contact-info">
+          <div class="contact-card">
+            <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+            <div>
+              <h4>Email</h4>
+              <a href="mailto:nikhilpulluri07@gmail.com">nikhilpulluri07@gmail.com</a>
+            </div>
+          </div>
+
+          <div class="contact-card">
+            <div class="contact-icon"><i class="fas fa-phone-alt"></i></div>
+            <div>
+              <h4>Phone</h4>
+              <a href="tel:+917981463761">+91 7981463761</a>
+            </div>
+          </div>
+
+          <div class="contact-card">
+            <div class="contact-icon"><i class="fas fa-map-pin"></i></div>
+            <div>
+              <h4>Location</h4>
+              <p>Hyderabad, Telangana, India</p>
+            </div>
+          </div>
+
+          <!-- Social links -->
+          <div class="contact-socials">
+            <a href="https://github.com/" target="_blank" class="social-btn" aria-label="GitHub">
+              <i class="fab fa-github"></i>
+            </a>
+            <a href="https://linkedin.com/" target="_blank" class="social-btn" aria-label="LinkedIn">
+              <i class="fab fa-linkedin-in"></i>
+            </a>
+            <a href="https://twitter.com/" target="_blank" class="social-btn" aria-label="Twitter">
+              <i class="fab fa-twitter"></i>
+            </a>
+            <a href="https://instagram.com/" target="_blank" class="social-btn" aria-label="Instagram">
+              <i class="fab fa-instagram"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Contact form -->
+        <form class="contact-form" id="contactForm" onsubmit="return false;">
+          <div class="form-group">
+            <input type="text" id="formName" placeholder="Your Name" required />
+          </div>
+          <div class="form-group">
+            <input type="email" id="formEmail" placeholder="Your Email" required />
+          </div>
+          <div class="form-group">
+            <input type="text" id="formSubject" placeholder="Subject" />
+          </div>
+          <div class="form-group">
+            <textarea id="formMessage" rows="5" placeholder="Your Message" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block" id="formSubmit">
+            <i class="fas fa-paper-plane"></i>&nbsp; Send Message
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       FOOTER
+       ============================================ -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 Pulluri Nikhil Kumar. Crafted with <i class="fas fa-heart highlight"></i> &amp; Code.</p>
+    </div>
+  </footer>
+
+  <!-- Back-to-top button -->
+  <button id="backToTop" class="back-to-top" aria-label="Back to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <!-- Main Script -->
+  <script src="script.js"></script>
+</body>
+
+</html>
